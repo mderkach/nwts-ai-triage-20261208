@@ -1,0 +1,12 @@
+schema: spec-driven
+
+context: |
+  Language: ru
+  Write artifacts in Russian. Keep OpenSpec structural headings and SHALL/MUST keywords in English.
+  The original assignment is in README.md. The app is a local Node.js server and an HTML page backed by an AI simulator.
+
+rules:
+  specs:
+    - Give each acceptance requirement a stable AC-N identifier.
+  tasks:
+    - Link acceptance requirements to the executable checks that cover them.
